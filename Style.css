@@ -1,9 +1,57 @@
-img {width: 200 px; }
-body {text-align: center;
+
+header {
+    margin-right:650px;
+    margin-left: 650px;
+    color: #000000;
+    color : #EAE0CF;
+    border :solid 3px #EAE0CF;  
+}
+body {
+    background-image: linear-gradient(50deg , #000000, #0D1117, #0A0E14 );
+}
+div {text-align: center;
 font-family: 'Verdana, Geneva, Tahoma, sans-serif';
-background :#111111;
-color: #F4Ede4;
+padding:10px;
+}
 .colored {
-    color: #F4Ede4;
+    color: #EAE0CF ;
+}
+@keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+.animated{
+    animation: spin 5s linear infinite;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 100%;
+    height: auto;
+}
+.grid {
+display: grid; grid-template-areas:
+"a b";
+gap:10px;
+margin:30px;
+background-color: var(--dark-col);
+}
+.first {
+grid-area:a;
+background-image: linear-gradient(60deg, #0B131D , #0A1018, #0A0F15 );
+color: #AD832F;
+align-self: center;
+}
+.second {
+grid-area:b;
+background-color: #0B1728;
+}
+.box{
+display: inline-block;
+padding: 30px;
+border:none;
+}
+@media (max-width: 600px){
+.flex-container {
+flex-direction: column;
 }
 }
